@@ -1,0 +1,31 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Envs and build
+.env
+.venv/
+venv/
+env/
+dist/
+build/
+
+# Checkpoints / logs
+wandb/
+mlruns/
+checkpoints/
+outputs/
+
+# Datasets (keep the README)
+datasets/**
+!datasets/README.md
+
+# Misc
+*.ipynb_checkpoints
+
